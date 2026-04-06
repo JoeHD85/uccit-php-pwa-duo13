@@ -22,7 +22,7 @@
 
     <div class="card" style="margin-top: 1rem;">
         <h2>About This App</h2>
-        <p>This Progressive Web App provides students with quick and convenient access to essential IT department resources. 
+        <p>This Progressive Web App provides students with quick and convenient access to essential department resources. 
             From browsing courses and faculty information to reviewing admissions details and connecting on social media, everything is available in one place.
             Designed for ease of use across both desktop and mobile devices, the app can be installed and used like a lightweight mobile application.</p>
         <p>
